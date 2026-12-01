@@ -1,0 +1,9 @@
+
+streamlit
+pandas
+numpy
+yfinance
+scikit-learn
+plotly
+joblib
+tensorflow
